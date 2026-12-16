@@ -1,0 +1,14 @@
+PROJECT IMPORT AND BUILD
+1. Android Studio > File > Open > select the StudentCounter_Assignment04_Complete folder (the folder containing settings.gradle.kts).
+2. Select JDK 17 if Android Studio asks.
+3. Allow Gradle sync. The project uses Android Gradle Plugin 8.13.2, Gradle 8.13, compile/target SDK 36, Google Services plugin 4.6.0, Firebase BoM 35.3.0, and Firestore.
+4. If Android SDK 36 is not installed, install it in SDK Manager.
+5. Ensure the Firebase console project has Cloud Firestore enabled.
+6. Run on an emulator/device with internet.
+7. Test in order: save 3 students; force-stop/reopen app; save the 4th; view records; try blank fields.
+8. Capture genuine screenshots only after each test succeeds.
+
+IMPORTANT
+- The previous starter ZIP did not contain root Gradle project files. This archive now includes settings.gradle.kts, root/app build.gradle.kts, gradle.properties, and Gradle wrapper properties.
+- The Gradle wrapper JAR and platform-specific gradlew scripts are not bundled. Android Studio can import/sync the Gradle project using its configured Gradle installation; if command-line wrapper is needed, generate it from Android Studio/Gradle.
+- Firebase project configuration is included for local use and excluded from Git by .gitignore.

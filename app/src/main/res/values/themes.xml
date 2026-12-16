@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.StudentCounter" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#8874AC</item>
+        <item name="colorPrimaryDark">#76629B</item>
+        <item name="colorAccent">#A995C8</item>
+        <item name="android:statusBarColor">#F8F6FC</item>
+        <item name="android:navigationBarColor">#F8F6FC</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
